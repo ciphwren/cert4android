@@ -54,7 +54,7 @@ directory. Especially `certificate_notification_connection_security` and
 
 ## Development
 
-This fork is maintained at `github.com/nikossvnk/cert4android`. Use JDK 25,
+This fork is maintained at `github.com/ciphwren/cert4android`. Use JDK 25,
 the included Gradle 9.8.2 wrapper, and Android SDK Platform 37.0. The module uses
 AGP 9.5.0, built-in Kotlin 2.4.21, Java 17 bytecode, and minSdk 23.
 Certificate dialogs use view binding; the AIDL service and trust-manager API remain.
